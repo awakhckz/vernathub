@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b126c1f7.css",
+    "main.js": "/static/js/main.ea01806c.js",
+    "index.html": "/index.html",
+    "main.b126c1f7.css.map": "/static/css/main.b126c1f7.css.map",
+    "main.ea01806c.js.map": "/static/js/main.ea01806c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b126c1f7.css",
+    "static/js/main.ea01806c.js"
+  ]
+}
